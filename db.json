@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "name": "Ramesh",
+      "email": "Ramesh@gmail.com",
+      "phone": "985658965",
+      "department": "MECH",
+      "course": "Java Fullstack",
+      "id": "8j3DfT--iWU"
+    },
+    {
+      "name": "a",
+      "email": "a@gmail.com",
+      "phone": "1234567890",
+      "department": "ISE",
+      "course": "Java",
+      "id": "2MjBFOAJvmw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
